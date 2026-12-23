@@ -4,7 +4,15 @@
 
 Digital Toolkit is a set of seven everyday utilities built by [Zain Ul Abidin](https://zain-studio-omega.vercel.app) with React, TypeScript and Vite. Everything runs in the browser — no sign-up, no uploads, no server — wrapped in a red/teal retro print design.
 
-<!-- Screenshots: add after production deploy (tool index + JSON formatter, QR generator, mobile view). -->
+## Screenshots
+
+![Desktop](docs/screenshots/desktop-main.png)
+
+![Feature view](docs/screenshots/desktop-feature.png)
+
+![Mobile](docs/screenshots/mobile-main.png)
+
+
 
 ## Tools
 
