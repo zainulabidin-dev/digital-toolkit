@@ -1,13 +1,18 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { ToolShell } from './components/ToolShell';
 import { useHashRoute } from './hooks/useHashRoute';
 import { TOOLS } from './tools/registry';
+import { applyToolSeo } from './lib/seo';
 
 export default function App() {
   const [route, navigate] = useHashRoute(TOOLS[0].id);
   const [query, setQuery] = useState('');
   const active = TOOLS.find((t) => t.id === route) ?? TOOLS[0];
   const ActiveTool = active.component;
+
+  useEffect(() => {
+    applyToolSeo(active);
+  }, [active]);
 
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -59,7 +64,7 @@ export default function App() {
           </ul>
           {visible.length === 0 && <p className="note">No tool matches “{query}”.</p>}
           <p className="index__foot">
-            Seven utilities, zero servers. Your text, passwords and codes never leave this tab.
+            Eight utilities, zero servers. Your text, passwords, files and codes never leave this tab.
           </p>
         </nav>
 

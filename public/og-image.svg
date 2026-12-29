@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Digital Toolkit — Small tools. Serious speed.">
+  <rect width="1200" height="630" fill="#f4ead8"/>
+  <rect x="40" y="40" width="1120" height="550" fill="#fdf8ec" stroke="#1c1917" stroke-width="6"/>
+  <rect x="56" y="56" width="1088" height="518" fill="none" stroke="#1c1917" stroke-width="2"/>
+  <text x="600" y="150" text-anchor="middle" font-family="monospace" font-size="28" letter-spacing="8" fill="#0b5a54">ALL TOOLS RUN IN YOUR BROWSER</text>
+  <text x="600" y="300" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="118" font-weight="bold" fill="#1c1917">DIGITAL <tspan fill="#c1272d" font-style="italic">TOOLKIT</tspan></text>
+  <text x="600" y="385" text-anchor="middle" font-family="monospace" font-size="36" letter-spacing="10" fill="#0b5a54">SMALL TOOLS. SERIOUS SPEED.</text>
+  <text x="600" y="490" text-anchor="middle" font-family="monospace" font-size="27" fill="#5c554b">JSON · PASSWORDS · QR · UNITS · TEXT · COLOUR · MARKDOWN · SHA-256</text>
+  <circle cx="1060" cy="500" r="34" fill="#0f766e"/>
+  <rect x="90" y="466" width="68" height="68" fill="#c1272d"/>
+</svg>

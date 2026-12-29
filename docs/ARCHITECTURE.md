@@ -61,6 +61,21 @@ first tool.
   decimal (KB/MB/GB) and binary (KiB/MiB/GiB) so the distinction is visible.
 - **Colour palettes** are deterministic: the same base hue + harmony always
   reproduces the same five swatches, which makes palettes shareable by hue.
+- **SHA-256 hashing** uses WebCrypto (`crypto.subtle.digest`) in secure
+  contexts, with a small pure-TypeScript FIPS 180-4 implementation as a
+  fallback for plain-HTTP/file contexts where `crypto.subtle` is undefined
+  (or rejects). Both engines are verified against the same RFC 6234
+  known-answer vectors, including the 1,000,000-byte multi-block case, and
+  the UI states which engine ran. Files are capped at 25 MB because they
+  are loaded into memory; nothing is uploaded. The verify field normalises
+  case/whitespace/separators before comparing, and match state is announced
+  in text (✓/✗), never by colour alone.
+- **SEO** is static-first: Open Graph, Twitter card, robots and JSON-LD
+  `WebApplication` metadata in `index.html` (plus `public/og-image.svg` and
+  `public/robots.txt`), and `src/lib/seo.ts` updates the document title and
+  description/OG/Twitter meta per tool. Hash routes are not separately
+  crawlable, so there is no per-tool canonical/sitemap yet — that needs the
+  production URL and, ideally, prerendering.
 - **Design system**: one hand-written stylesheet (`src/styles/index.css`)
   with CSS variables for the red/teal retro print palette — cream paper,
   2px ink borders, hard offset shadows, halftone dot background, serif
@@ -73,6 +88,7 @@ first tool.
 Vitest suites in `tests/` cover each tool's `logic.ts`: JSON
 format/minify/error handling, password charset guarantees and entropy,
 unit conversions including temperature and round-trips, text statistics,
-palette determinism and HSL↔hex, QR input validation, and Markdown parsing
+palette determinism and HSL↔hex, QR input validation, SHA-256 known-answer
+vectors for both engines plus registry/SEO integration, and Markdown parsing
 including the raw-HTML and unsafe-link cases. Components are thin enough
 that logic coverage carries the risk; there are no component tests yet.

@@ -412,6 +412,30 @@ code { font-family: var(--font-mono); font-size: 0.9em; }
 .markdown-preview :not(pre) > code { background: #f0e3c8; padding: 0.05rem 0.3rem; border: 1px solid rgba(28,25,23,0.35); }
 .markdown-preview hr { border: 0; border-top: 4px double var(--ink); margin: 1rem 0; }
 
+/* ---------- SHA-256 hash ---------- */
+.hash-out {
+  display: grid;
+  gap: 0.6rem;
+  background: var(--ink);
+  color: var(--paper-2);
+  border: var(--border);
+  box-shadow: 5px 5px 0 var(--teal);
+  padding: 1rem 1.1rem;
+}
+.hash-out .field__label { color: var(--mustard); }
+.hash-out__value {
+  font-family: var(--font-mono);
+  font-size: clamp(0.85rem, 2.6vw, 1.1rem);
+  line-height: 1.6;
+  word-break: break-all;
+}
+.hash-out__base64 { margin: 0; font-size: 0.85rem; word-break: break-all; }
+.hash-out .btn { background: var(--paper-2); }
+input[type='file'] { font: inherit; max-width: 100%; }
+.match-note { border: var(--border); padding: 0.6rem 0.8rem; font-weight: 700; }
+.match-note--match { background: #e2f2ee; border-left: 8px solid var(--teal); color: var(--teal-dark); }
+.match-note--mismatch, .match-note--invalid { background: #fbe9e7; border-left: 8px solid var(--red); color: var(--red-dark); }
+
 /* ---------- Footer ---------- */
 .footer {
   margin-top: 2rem;

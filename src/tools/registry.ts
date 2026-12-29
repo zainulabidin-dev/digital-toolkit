@@ -4,6 +4,7 @@ import { JsonFormatter } from './json-formatter/JsonFormatter';
 import { MarkdownPreview } from './markdown-preview/MarkdownPreview';
 import { PasswordGenerator } from './password-generator/PasswordGenerator';
 import { QrGenerator } from './qr-generator/QrGenerator';
+import { Sha256Hash } from './sha256-hash/Sha256Hash';
 import { UnitConverter } from './unit-converter/UnitConverter';
 import { WordCounter } from './word-counter/WordCounter';
 
@@ -72,5 +73,13 @@ export const TOOLS: ToolDef[] = [
     blurb: 'Write Markdown, see it rendered — safely, with no raw HTML execution.',
     keywords: 'markdown preview render md',
     component: MarkdownPreview,
+  },
+  {
+    id: 'sha256-hash',
+    index: '08',
+    title: 'SHA-256 Hash Generator',
+    blurb: 'Hash text or a file and verify it against an expected SHA-256 checksum.',
+    keywords: 'sha-256 sha256 hash checksum digest verify fingerprint crypto file integrity',
+    component: Sha256Hash,
   },
 ];
