@@ -2,7 +2,7 @@
 
 **Small tools. Serious speed.**
 
-Digital Toolkit is a set of eight everyday utilities built by [Zain Ul Abidin](https://zain-studio-omega.vercel.app) with React, TypeScript and Vite. Everything runs in the browser — no sign-up, no uploads, no server — wrapped in a red/teal retro print design.
+Digital Toolkit is a set of eight everyday utilities built by [Zain Ul Abidin](https://zain-studio-omega.vercel.app) with React, TypeScript and Vite. Everything runs in the browser — no sign-up, no uploads, no server — wrapped in a “Precision Bench” glass-instrument design with CSS 3D tilt, an orbit-dial masthead, pointer parallax and reduced-motion support.
 
 <!-- Screenshots: add after production deploy (tool index + JSON formatter, QR generator, mobile view). -->
 
@@ -27,7 +27,7 @@ Every tool has validation and error states, copy/download where it makes sense, 
 | --- | --- |
 | App | React 18, TypeScript (strict), Vite 6 |
 | QR encoding | [`qrcode`](https://www.npmjs.com/package/qrcode) (the only runtime dependency besides React) |
-| Styling | Hand-written CSS design system — cream paper, ink borders, hard offset shadows, halftone dots |
+| Styling | Hand-written CSS design system — Precision Bench: cool instrument grey, navy/electric-blue/lime, glass panels, 3D tilt + parallax, reduced-motion safe |
 | Tests | Vitest, covering the pure logic of every tool |
 
 ### Why Vite instead of Next.js?
@@ -39,10 +39,10 @@ The portfolio cover lists React/Next.js/TypeScript. This project is deliberately
 ```
 digital-toolkit/
 ├── src/
-│   ├── components/        # ToolShell (printed-card frame), CopyButton
+│   ├── components/        # ToolShell (glass instrument frame), CopyButton
 │   ├── hooks/             # useCopy, useHashRoute (tiny hash router)
 │   ├── lib/               # clipboard + download helpers
-│   ├── styles/            # red/teal retro print design system
+│   ├── styles/            # Precision Bench design system (3D tilt, parallax, reduced-motion)
 │   ├── tools/             # one folder per tool
 │   │   ├── registry.ts    # tool catalogue that drives nav + routing
 │   │   ├── json-formatter/       logic.ts + JsonFormatter.tsx
