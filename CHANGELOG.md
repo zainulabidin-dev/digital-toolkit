@@ -1,0 +1,13 @@
+# Changelog
+
+## 2026-12-29 (SHA-256 tool)
+- Added tool 08, SHA-256 Hash Generator (`#/sha256-hash`): live text hashing (UTF-8) and local file hashing (≤25 MB) via WebCrypto, hex + base64 output with copy buttons, uppercase toggle, byte count, and verify-against-expected-hash comparison. Pure-TypeScript fallback for non-secure contexts, verified against RFC 6234 vectors; UI discloses which engine ran and warns SHA-256 is not for password storage.
+- SEO/OG: Open Graph, Twitter card, robots meta + `public/robots.txt`, JSON-LD WebApplication, `public/og-image.svg`, `<noscript>` note, and per-tool title/meta updates (`src/lib/seo.ts`).
+- Accessibility: labelled inputs, `aria-live` hash output, text (not colour-only) match status, `aria-invalid` on the verify field.
+- CI now runs an explicit typecheck step before tests/build. Tests: 53 passing (18 new). Not pushed/deployed in this change.
+
+## 2026-12-29
+- Universal Master Instructions audit completed; see portfolio audit roadmap for phased upgrades.
+
+## 2026-12-29 (Infra)
+- Added MIT `LICENSE` and GitHub Actions CI (`.github/workflows/ci.yml`: install, test, check/build as applicable). Not pushed/deployed in this change.
