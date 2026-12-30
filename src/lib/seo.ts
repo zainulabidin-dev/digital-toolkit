@@ -3,7 +3,7 @@
 export const SITE_NAME = 'Digital Toolkit';
 export const SITE_TAGLINE = 'Small tools. Serious speed.';
 export const SITE_DESCRIPTION =
-  'Digital Toolkit — small tools, serious speed. JSON, passwords, QR codes, units, text, colour, Markdown and SHA-256 hashes, all in your browser. No sign-up, no uploads.';
+  'Digital Toolkit — small tools, serious speed. JSON, passwords, QR codes, units, text, colour, Markdown, SHA-256 hashes and CSV-to-JSON conversion, all in your browser. No sign-up, no uploads.';
 
 export interface ToolSeoInput {
   title: string;
