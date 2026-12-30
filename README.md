@@ -2,7 +2,7 @@
 
 **Small tools. Serious speed.**
 
-Digital Toolkit is a set of eight everyday utilities built by [Zain Ul Abidin](https://zain-studio-omega.vercel.app) with React, TypeScript and Vite. Everything runs in the browser — no sign-up, no uploads, no server — wrapped in a “Precision Bench” glass-instrument design with CSS 3D tilt, an orbit-dial masthead, pointer parallax and reduced-motion support.
+Digital Toolkit is a set of nine everyday utilities built by [Zain Ul Abidin](https://zain-studio-omega.vercel.app) with React, TypeScript and Vite. Everything runs in the browser — no sign-up, no uploads, no server — wrapped in a “Precision Bench” glass-instrument design with CSS 3D tilt, an orbit-dial masthead, pointer parallax and reduced-motion support.
 
 <!-- Screenshots: add after production deploy (tool index + JSON formatter, QR generator, mobile view). -->
 
@@ -32,7 +32,7 @@ Every tool has validation and error states, copy/download where it makes sense, 
 
 ### Why Vite instead of Next.js?
 
-The portfolio cover lists React/Next.js/TypeScript. This project is deliberately built with **React + Vite + TypeScript**: all eight tools are client-side only, with no server data, auth or SEO-critical pages, so a static single-page app is the honest fit — it deploys to any static host, loads instantly, and keeps user input (passwords, JSON, text) entirely on the device. Next.js would add a server runtime this app never uses. The component and TypeScript structure transfers to Next.js unchanged if a future version needs server features.
+The portfolio cover lists React/Next.js/TypeScript. This project is deliberately built with **React + Vite + TypeScript**: all nine tools are client-side only, with no server data, auth or SEO-critical pages, so a static single-page app is the honest fit — it deploys to any static host, loads instantly, and keeps user input (passwords, JSON, text) entirely on the device. Next.js would add a server runtime this app never uses. The component and TypeScript structure transfers to Next.js unchanged if a future version needs server features.
 
 ## Architecture
 
@@ -78,7 +78,7 @@ No environment variables are required (`.env.example` documents why). Open the U
 ## Tests and build
 
 ```bash
-npm test          # Vitest: 53 tests over the eight tools' logic, registry and SEO helpers
+npm test          # Vitest: 53 tests over the nine tools' logic, registry and SEO helpers
 npm run typecheck # TypeScript strict check
 npm run build     # typecheck + production build into dist/
 npm run preview   # serve the production build locally
