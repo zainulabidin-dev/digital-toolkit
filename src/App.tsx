@@ -47,7 +47,7 @@ export default function App() {
           </h1>
           <p className="masthead__tagline">Small tools. Serious speed.</p>
           <p className="masthead__note">
-            Eight precision utilities on one bench — format, generate, convert and verify
+            Nine precision utilities on one bench — format, generate, convert and verify
             without your text, passwords or files ever leaving this tab.
           </p>
         </div>
@@ -62,7 +62,7 @@ export default function App() {
             <span className="dial__chip">Aa</span>
             <span className="dial__chip">#</span>
             <div className="dial__core">
-              08<small>TOOLS · LOCAL</small>
+              09<small>TOOLS · LOCAL</small>
             </div>
           </div>
         </div>
@@ -96,7 +96,7 @@ export default function App() {
           </ul>
           {visible.length === 0 && <p className="note">No tool matches “{query}”.</p>}
           <p className="index__foot">
-            Eight utilities, zero servers. Your text, passwords, files and codes never leave this tab.
+            Nine utilities, zero servers. Your text, passwords, files and codes never leave this tab.
           </p>
         </nav>
 
