@@ -1,5 +1,6 @@
 import type { ComponentType } from 'react';
 import { ColorPalette } from './color-palette/ColorPalette';
+import { CsvToJson } from './csv-to-json/CsvToJson';
 import { JsonFormatter } from './json-formatter/JsonFormatter';
 import { MarkdownPreview } from './markdown-preview/MarkdownPreview';
 import { PasswordGenerator } from './password-generator/PasswordGenerator';
@@ -81,5 +82,13 @@ export const TOOLS: ToolDef[] = [
     blurb: 'Hash text or a file and verify it against an expected SHA-256 checksum.',
     keywords: 'sha-256 sha256 hash checksum digest verify fingerprint crypto file integrity',
     component: Sha256Hash,
+  },
+  {
+    id: 'csv-to-json',
+    index: '09',
+    title: 'CSV to JSON',
+    blurb: 'Convert CSV rows to JSON objects, including quoted commas and escaped quotes.',
+    keywords: 'csv json convert comma separated spreadsheet rows headers import',
+    component: CsvToJson,
   },
 ];
